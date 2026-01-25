@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.amatic-sc-bold {
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+body { 
+    background-color: #eeeeeed7;
+}
+
+header {
+    display: flex; 
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    background-color: #735F63;
+    height: 60px;
+    padding: 10px;
+}
+
+header #logo {
+    flex: 0 1 160px;
+    align-self: center;
+    margin: 3px;
+    padding: 10px;
+}
+
+nav {
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: end;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+nav a {
+    align-self: center;
+    flex-basis: 100px;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    height: 100%;
+    font-weight: 600;
+}
+
+nav a:hover {
+    background-color: #A69296;
+    color: #31292b;
+    border-radius: 4px;
+    transition: background-color 0.5s color 0.5s;
+}
+
+main {
+    display: grid;
+    grid-template-columns: auto 60vw auto;
+    margin-top: 20px;
+}
+
+section#receita {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px 8px 0px 0px;
+    margin-bottom: 0px;
+    grid-column: 2;
+}
+
+h1 {
+    font-family: "Amatic SC", sans-serif;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 50px;
+}
+
+p, li{
+    font-size: 18px;
+    padding: 5px;
+    text-indent: 30px;
+    line-height: 1.5em;
+    text-align: justify;
+    margin: 8px 0px;
+}
+
+ul {
+    list-style: none
+}
+
+h2 {
+    font-family: "Amatic SC", sans-serif;
+    margin-left: 10px;
+    color: rgb(48, 14, 14);
+    border-left: 4px solid rgb(48, 14, 14);
+    padding: 10px;
+    background-image: linear-gradient(to right, #faf4f4, #ffffff );
+    font-size: 30px;
+    font-weight: bold;
+}
+
+div img {
+    width: 70%;
+}
+
+div {
+    margin-top: 8px;
+    text-align: center;
+}
+
+section#origemTiramisu {
+    grid-column: 2;
+    background-color: #fcecec;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+section {
+    box-shadow: 5px 2px 16px rgba(0, 0, 0, 0.089);
+}
+
+section#sobreAutor {
+    grid-column: 2;
+    background-color: #ffffff;
+}
